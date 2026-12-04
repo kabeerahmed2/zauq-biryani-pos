@@ -1,0 +1,18 @@
+{
+  "name": "Zauq — Biryani & Catering Center",
+  "short_name": "Zauq POS",
+  "description": "Point of Sale, Pakwan Booking & Ledger for Zauq — Biryani & Catering Center",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A1A1D",
+  "theme_color": "#1A1A1D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/zauq-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
